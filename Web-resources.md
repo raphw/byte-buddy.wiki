@@ -4,3 +4,5 @@ This page contains a collection of blog articles and conference presentations ab
 * [Introduction to runtime code generation (Rebel Labs)](http://zeroturnaround.com/rebellabs/how-to-make-java-more-dynamic-with-runtime-code-generation)
 * [Introduction to annotation-bases APIs with Java agents](http://mydailyjava.blogspot.no/2015/01/make-agents-not-frameworks.html)
 * [Presentation of Java byte code at Java Zone 2014](http://vimeo.com/105869193)
+* [Live coding demo for Nighthacking](https://www.youtube.com/watch?v=oqTruAvFm7g)
+* [Explanation of invokedynamic with code examples using Byte Buddy](http://mydailyjava.blogspot.no/2015/03/dismantling-invokedynamic.html)
