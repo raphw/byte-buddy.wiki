@@ -6,3 +6,4 @@ This page contains a collection of blog articles and conference presentations ab
 * [Presentation of Java byte code at Java Zone 2014](http://vimeo.com/105869193)
 * [Live coding demo for Nighthacking](https://www.youtube.com/watch?v=oqTruAvFm7g)
 * [Explanation of invokedynamic with code examples using Byte Buddy](http://mydailyjava.blogspot.no/2015/03/dismantling-invokedynamic.html)
+* [Article on aspect-oriented programming with Java agents (German)](http://rafael.codes/upload/java-aktuell-03-2015.pdf)
