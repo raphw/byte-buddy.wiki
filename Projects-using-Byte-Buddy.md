@@ -8,3 +8,4 @@ This page contains a non-inclusive list of projects using Byte Buddy. Another li
 - [Quasar](http://www.paralleluniverse.co/quasar): Actor framework.
 - [Equals verifier](http://jqno.nl/equalsverifier): Testing library for object equality.
 - [Instana](https://www.instana.com): APM tool.
+- [Apache Beam](http://beam.incubator.apache.org): Parallel processing framework.
