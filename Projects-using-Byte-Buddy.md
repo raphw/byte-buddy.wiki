@@ -9,3 +9,4 @@ This page contains a non-inclusive list of projects using Byte Buddy. Another li
 - [Equals verifier](http://jqno.nl/equalsverifier): Testing library for object equality.
 - [Instana](https://www.instana.com): APM tool.
 - [Apache Beam](http://beam.incubator.apache.org): Parallel processing framework.
+- [Ui4j](https://github.com/ui4j/ui4j): Web Automation for Java.
