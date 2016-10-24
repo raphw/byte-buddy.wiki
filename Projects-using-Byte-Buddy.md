@@ -3,7 +3,7 @@ This page contains a non-inclusive list of projects using Byte Buddy. Another li
 - [Mockito](http://mockito.org): Mocking framework.
 - [Bazle](https://www.bazel.io): Build system by Google.
 - [Aeron](https://github.com/real-logic/Aeron): High performance UDP and IPC.
-- [Stagemonitor](https://github.com/stagemonitor/stagemonitor): Application runtime monitoring.
+- [Stagemonitor](http://www.stagemonitor.org): Application runtime monitoring.
 - [Spock](http://spockframework.org/): Testing and mocking framework.
 - [Quasar](http://www.paralleluniverse.co/quasar): Actor framework.
 - [Equals verifier](http://jqno.nl/equalsverifier): Testing library for object equality.
