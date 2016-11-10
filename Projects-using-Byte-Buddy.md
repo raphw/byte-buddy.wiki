@@ -10,3 +10,4 @@ This page contains a non-inclusive list of projects using Byte Buddy. Another li
 - [Instana](https://www.instana.com): APM tool.
 - [Apache Beam](http://beam.incubator.apache.org): Parallel processing framework.
 - [Ui4j](https://github.com/ui4j/ui4j): Web Automation for Java.
+- [Flow](http://findtheflow.io): Tool to better understand Java applications.
