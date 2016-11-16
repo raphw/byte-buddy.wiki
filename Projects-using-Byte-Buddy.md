@@ -1,6 +1,7 @@
 This page contains a non-inclusive list of projects using Byte Buddy. Another list of OSS using Byte Buddy that is [hosted on Maven Central](http://mvnrepository.com/artifact/net.bytebuddy/byte-buddy/usages) is also available externally. Any project using Byte Buddy can be added to this list:
 
 - [Mockito](http://mockito.org): Mocking framework.
+- [Hibernate](http://hibernate.org): ORM framework.
 - [Bazle](https://www.bazel.io): Build system by Google.
 - [Aeron](https://github.com/real-logic/Aeron): High performance UDP and IPC.
 - [Stagemonitor](http://www.stagemonitor.org): Application runtime monitoring.
