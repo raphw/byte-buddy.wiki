@@ -9,3 +9,4 @@ This page contains a collection of blog articles and conference presentations ab
 * [Article on aspect-oriented programming with Java agents (German)](http://rafael.codes/upload/java-aktuell-03-2015.pdf)
 * [Beginner's guide on writing Java agents with Byte Buddy](http://www.infoq.com/articles/Easily-Create-Java-Agents-with-ByteBuddy)
 * [Introduction to Byte Buddy](http://www.oraclejavamagazine-digital.com/javamagazine/november_december_2015)
+* [Dynamic attachment with Byte Buddy](https://www.sitepoint.com/fixing-bugs-in-running-java-code-with-dynamic-attach/)
