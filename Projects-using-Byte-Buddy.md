@@ -2,7 +2,7 @@ This page contains a non-inclusive list of projects using Byte Buddy. Another li
 
 - [Mockito](http://mockito.org): Mocking framework.
 - [Hibernate](http://hibernate.org): ORM framework.
-- [Bazle](https://www.bazel.io): Build system by Google.
+- [Bazel](https://www.bazel.io): Build system by Google.
 - [Aeron](https://github.com/real-logic/Aeron): High performance UDP and IPC.
 - [Stagemonitor](http://www.stagemonitor.org): Application runtime monitoring.
 - [Spock](http://spockframework.org/): Testing and mocking framework.
