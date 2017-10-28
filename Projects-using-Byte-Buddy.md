@@ -3,8 +3,10 @@ This page contains a non-inclusive list of projects using Byte Buddy. Another li
 - [Mockito](http://mockito.org): Mocking framework.
 - [Hibernate](http://hibernate.org): ORM framework.
 - [Bazel](https://www.bazel.io): Build system by Google.
+- [Jackson](https://github.com/FasterXML/jackson): Marshalling und unmarshalling library.
 - [Aeron](https://github.com/real-logic/Aeron): High performance UDP and IPC.
 - [Stagemonitor](http://www.stagemonitor.org): Application runtime monitoring.
+- [Selenium](http://www.seleniumhq.org): Browser test automation.
 - [Spock](http://spockframework.org/): Testing and mocking framework.
 - [Quasar](http://www.paralleluniverse.co/quasar): Actor framework.
 - [Equals verifier](http://jqno.nl/equalsverifier): Testing library for object equality.
@@ -13,4 +15,5 @@ This page contains a non-inclusive list of projects using Byte Buddy. Another li
 - [Ui4j](https://github.com/ui4j/ui4j): Web Automation for Java.
 - [Flow](http://findtheflow.io): Tool to better understand Java applications.
 - [Redisson](https://redisson.org): In-Memory data grid.
+- [Power Mock](https://github.com/powermock/powermock): Mocking library.
 
