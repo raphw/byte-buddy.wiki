@@ -16,4 +16,5 @@ This page contains a non-inclusive list of projects using Byte Buddy. Another li
 - [Flow](http://findtheflow.io): Tool to better understand Java applications.
 - [Redisson](https://redisson.org): In-Memory data grid.
 - [Power Mock](https://github.com/powermock/powermock): Mocking library.
+- [Census tracer](https://github.com/census-instrumentation): Instrumentation for Cenus Tracer.
 
