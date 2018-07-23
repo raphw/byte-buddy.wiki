@@ -17,4 +17,7 @@ This page contains a non-inclusive list of projects using Byte Buddy. Another li
 - [Redisson](https://redisson.org): In-Memory data grid.
 - [Power Mock](https://github.com/powermock/powermock): Mocking library.
 - [Census tracer](https://github.com/census-instrumentation): Instrumentation for Cenus Tracer.
-
+- [Apache Skywalking](http://skywalking.apache.org): APM tool.
+- [Datadog APM](https://www.datadoghq.com/apm): APM tool.
+- [Elastic APM](https://www.elastic.co/solutions/apm): APM tool.
+- [AssertJ](http://joel-costigliola.github.io/assertj): Java assertion library.
