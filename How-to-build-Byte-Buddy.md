@@ -6,4 +6,4 @@ cd byte-buddy
 mvn package
 ```
 
-On these commands, Byte Buddy is cloned from GitHub and built on your machine. Byte Buddy is currently tested for versions 6 and upwards of the JDK on CI servers.
+On these commands, Byte Buddy is cloned from GitHub and built on your machine. Further build options are listed in the root POM file. Byte Buddy is currently tested for versions 6 and upwards of the JDK on CI servers.
