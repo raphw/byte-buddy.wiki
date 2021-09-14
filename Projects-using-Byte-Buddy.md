@@ -20,4 +20,4 @@ This page contains a non-inclusive list of projects using Byte Buddy. Another li
 - [Apache Skywalking](http://skywalking.apache.org): APM tool.
 - [Datadog APM](https://www.datadoghq.com/apm): APM tool.
 - [Elastic APM](https://www.elastic.co/solutions/apm): APM tool.
-- [AssertJ](http://joel-costigliola.github.io/assertj): Java assertion library.
+- [AssertJ](https://assertj.github.io/doc): Java assertion library.
