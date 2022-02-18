@@ -10,3 +10,4 @@ This page contains a collection of blog articles and conference presentations ab
 * [Beginner's guide on writing Java agents with Byte Buddy](http://www.infoq.com/articles/Easily-Create-Java-Agents-with-ByteBuddy)
 * [Introduction to Byte Buddy](http://www.oraclejavamagazine-digital.com/javamagazine/november_december_2015)
 * [Dynamic attachment with Byte Buddy](https://www.sitepoint.com/fixing-bugs-in-running-java-code-with-dynamic-attach/)
+* [Creating proxies similar to cglib with Byte Buddy](http://mydailyjava.blogspot.com/2022/02/using-byte-buddy-for-proxy-creation.html)
