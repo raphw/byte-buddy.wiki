@@ -21,3 +21,4 @@ This page contains a non-inclusive list of projects using Byte Buddy. Another li
 - [Datadog APM](https://www.datadoghq.com/apm): APM tool.
 - [Elastic APM](https://www.elastic.co/solutions/apm): APM tool.
 - [AssertJ](https://assertj.github.io/doc): Java assertion library.
+- [Steadybit](https://steadybit.com/): Chaos & resilience engineering tool.
