@@ -22,3 +22,4 @@ This page contains a non-inclusive list of projects using Byte Buddy. Another li
 - [Elastic APM](https://www.elastic.co/solutions/apm): APM tool.
 - [AssertJ](https://assertj.github.io/doc): Java assertion library.
 - [Steadybit](https://steadybit.com/): Chaos & resilience engineering tool.
+- [Auto Class Accessors Maven Plugin](https://github.com/manoelcampos/auto-class-accessors-maven-plugin): replaces direct public instance fields access by getter/setter calls at build time.
